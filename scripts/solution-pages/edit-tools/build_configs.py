@@ -1,0 +1,138 @@
+import json, glob, os
+E = os.path.dirname(os.path.abspath(__file__))
+B = E + "/broll/"
+def src(t): return glob.glob(os.path.expanduser(f"~/Desktop/Movie*{t}*.mov"))[0]
+def step(n, at, title, banner, until, card=None):
+    return [{"type": "card", "at": at, "dur": 1.3, "tag": f"STEP {n}", "text": card or title},
+            {"type": "banner", "at": at, "offset": 1.3, "until": until, "tag": f"STEP {n}", "text": banner}]
+def bub(at, until, text, label="SAY THIS"):
+    return {"type": "bubble", "at": at, "until": until, "text": text, "label": label}
+def ends(at, sub):
+    return [{"type": "end", "version": "youtube", "at": at, "text": "FREE ONE-PAGER", "sub": sub + " Link in the description."},
+            {"type": "end", "version": "page", "at": at, "text": "FREE ONE-PAGER", "sub": sub + " Grab it on this page."}]
+DJ = lambda at, until: {"type": "lower", "at": at, "until": until, "title": "D.J. PARIS", "sub": "Host, Keeping It Real Podcast. 700+ agent interviews."}
+V = {}
+SRC = {"21": "NAR 2026 Profile of Home Buyers and Sellers", "25": "NAR 2025 Technology Survey", "27": "NAR 2026 Member Profile", "28": "NAR 2026 Profile of Home Buyers and Sellers", "29": "NAR 2026 Member Profile", "30": "NAR 2026 Profile of Home Buyers and Sellers"}
+V["21"] = dict(t="12.09", slug="call-your-sphere",
+  cuts=[{"from": "I'm going to say that again", "keep": "Now that's the National"},
+        {"from": "Say that you'll", "keep": "say they tell you"},
+        {"from": "Illinois has a required", "keep": "Illinois has required"},
+        {"from": "Step 4 after you hang up", "keep": "Step 4 after you hang up"}],
+  punch=["Nobody wants that call", "Everybody has one", "you blew it", "the person who pays attention"],
+  fixes=[{"find": "connect you to", "to": "connect|you|two."}, {"find": "one pager", "to": "one-pager.|"}, {"find": "seller reports", "to": "seller|report,"}],
+  g=[{"type": "stat", "at": "Almost 9 in", "until": "the same agent", "text": "9 IN 10", "label": "buyers would use or recommend their agent again"},
+     {"type": "broll", "at": "so your past clients", "until": "just don't call", "image": B + "sp21-a.png"},
+     {"type": "broll", "at": "Both of you know", "until": "they forget you", "image": B + "sp21-b.png"},
+     DJ("I've never practiced", "who have"),
+     *step(1, "Step 1", "CALL 5 PEOPLE", "Call 5 people before 10 a.m.", "for a call back"),
+     bub("It's been way", "that's on me", "It's been way too long, and that's on me.", "IF IT'S BEEN YEARS"),
+     *step(2, "Step 2", "ASK ABOUT THE HOUSE", "Ask about their house, not selling it", "the name tomorrow"),
+     bub("what's the home project", "you'll get to", "What's the home project you keep saying you'll get to?", "ASK THIS"),
+     bub("I know the best", "connect you to", "I know the best person for that. I'll connect you two.", "THEN SAY"),
+     *step(3, "step 3", "LET THEM TALK", "Let them talk", "since January 2025"),
+     *step(4, "Step 4", "WRITE ONE NOTE", "Type one line in their contact", "to a recording"),
+     bub("last time we talked", "How'd it go", "Last time we talked, you were training for a half marathon. How'd it go?", "NEXT CALL"),
+     {"type": "banner", "at": "skip this", "until": "they liked you", "tag": "SKIP IT", "text": "They hire someone else"},
+     {"type": "banner", "at": "do it and", "until": "pays attention", "tag": "DO IT", "text": "You never run out of reasons to call"},
+     *ends("So there are 10", "10 more openers.")])
+V["25"] = dict(t="12.12", slug="behind-on-ai",
+  cuts=[{"from": "It's the wrong", "keep": "it's wrong that anyone"},
+        {"from": "If it makes AI", "keep": "AI makes things up"},
+        {"from": "That's how you join", "keep": "That's how you join"}],
+  punch=["That's the weakest thing", "Don't write anything yet", "Tell me the exact line", "you stop feeling behind"],
+  fixes=[{"find": "My guest", "to": "My|guess"}, {"find": "Chat GPT Claw", "to": "ChatGPT,||Claude,"}, {"find": "one pager", "to": "one-pager.|"}],
+  g=[{"type": "stat", "at": "Almost half of", "until": "listing descriptions", "text": "46%", "label": "of agents say AI had no noticeable impact on their business"},
+     {"type": "broll", "at": "You type write", "until": "like a brochure", "image": B + "sp25-a.png"},
+     DJ("I've interviewed over", "use it instead"),
+     *step(1, "step one", "MAKE IT INTERVIEW YOU", "Make AI interview you", "in your voice"),
+     bub("I need to update", "way I talk", "I need to update a seller. No offers in 30 days. Don't write anything yet. Ask me questions, one at a time. Then write it short, the way I talk.", "SAY THIS TO AI"),
+     {"type": "broll", "at": "Answer out loud", "until": "no addresses", "image": B + "sp25-b.png"},
+     *step(2, "Step two", "TEACH IT YOUR VOICE", "Make it learn how you write", "every new chat"),
+     bub("Write five rules", "I write", "Write five rules for how I write."),
+     *step(3, "Step three", "PRACTICE THE HARD CALL", "Practice the call you're dreading", "the real call"),
+     bub("Play a stubborn", "I lost you", "Play a stubborn seller. You think your home is worth $40,000 more than nearby sales. After six rounds, stop. Tell me the exact line where I lost you."),
+     *step(4, "step four", "PROTECT YOUR LICENSE", "Keep your license safe", "managing broker first"),
+     bub("List every fact", "give you", "List every fact in this draft that I didn't give you.", "ASK IT THIS"),
+     {"type": "banner", "at": "Skip this", "until": "bad at tech", "tag": "SKIP IT", "text": "The messages you dread stay unsent"},
+     {"type": "banner", "at": "Do it and", "until": "feeling behind", "tag": "DO IT", "text": "The update goes out today, in your words"},
+     *ends("Every prompt is", "Every prompt, word for word.")])
+V["27"] = dict(t="12.15", slug="is-this-still-worth-it",
+  cuts=[{"from": "Step one get your hourly", "keep": "Step one get your hourly"},
+        {"from": "if you let your license go", "keep": "If you let your license go"},
+        {"from": "through that agent"},
+        {"from": "After you stop", "keep": "and you'll stop"},
+        {"from": "The free one pager has", "keep": "the free one pager has"}],
+  punch=["A bad day can't", "two different jobs", "that list pays you nothing", "a feeling or a number"],
+  fixes=[{"find": "one pager", "to": "one-pager|"}, {"find": "part time", "to": "part-time.|"}],
+  g=[{"type": "stat", "at": "Half of Realtors", "until": "where you fit", "text": "$59,200", "label": "Half of Realtors made less than this in 2025, before expenses"},
+     {"type": "broll", "at": "On your worst days", "until": "rough Tuesday", "image": B + "sp27-a.png"},
+     DJ("I've never practiced", "who have"),
+     *step(1, "Step one", "YOUR HOURLY PAY", "Get your hourly pay per deal", "after taxes"),
+     {"type": "broll", "at": "List every closing", "until": "by the hours", "image": B + "sp27-b.png"},
+     *step(2, "step two", "COUNT YOUR CLIENTS", "Count your past clients before you walk away", "share of a referral"),
+     bub("What's the yearly fee", "share of a referral", "What's the yearly fee? What's my share of a referral?", "ASK A REFERRAL BROKER"),
+     *step(3, "step three", "SET A DATE + A NUMBER", "Set a date and a number", "reopen the question"),
+     bub("In 90 days", "on that day", "In 90 days, I need three signed clients. If I don't have them, I'm going part-time. Ask me on that day.", "TEXT ONE PERSON"),
+     {"type": "banner", "at": "Skip this", "until": "in this business", "tag": "SKIP IT", "text": "You ask it every bad day for years"},
+     {"type": "banner", "at": "But do the exercise", "until": "one rude client", "tag": "DO IT", "text": "You know which part of the job pays you"},
+     *ends("the exact text", "All three steps and the exact text.")])
+V["28"] = dict(t="12.19", slug="new-agent-what-to-do-first",
+  cuts=[],
+  punch=["on your logo", "none of it talks to a buyer", "I need practice", "you stop getting ready"],
+  fixes=[{"find": "your guests at", "to": "your|guess|at"}, {"find": "text to three", "to": "text|the|three"}, {"find": "one pager", "to": "one-pager|"}],
+  g=[{"type": "stat", "at": "New agents most", "until": "on your logo", "text": "52%", "label": "of first-time buyers found their agent through a referral"},
+     {"type": "broll", "at": "you build a website", "until": "it feels safe", "image": B + "sp28-a.png"},
+     DJ("I've never practiced", "who have"),
+     *step(1, "Step one", "TELL 100 PEOPLE", "Tell 100 people. Ask for practice.", "should never do"),
+     bub("news I just", "need practice", "News: I got my real estate license. I'm not asking for business. I need practice.", "TEXT THIS"),
+     bub("Can I run the", "me a favor", "Can I run the numbers on what your place is worth? Or what your rent would buy? You'd be doing me a favor.", "THEN THIS"),
+     bub("What's the one thing", "never do", "What's one thing your last agent did that I should never do?", "THEN ASK"),
+     *step(2, "Step two", "WRITE 3 PRACTICE OFFERS", "Write three offers nobody will send", "I got wrong"),
+     *step(3, "Step three", "FIVE AND FIVE", "5 conversations a day. 5 homes a week.", "or ask AI"),
+     {"type": "broll", "at": "Sunday open houses", "until": "into your phone", "image": B + "sp28-b.png"},
+     {"type": "banner", "at": "Skip this", "until": "show for it", "tag": "SKIP IT", "text": "Month three looks like month one"},
+     {"type": "banner", "at": "Do what I", "until": "hold a license", "tag": "DO IT", "text": "Real talks with real people"},
+     *ends("The free one", "The exact texts and the scorecard.")])
+V["29"] = dict(t="12.22", slug="burning-savings",
+  cuts=[{"from": "Then check", "keep": "the check always"},
+        {"from": "That's $8,000", "keep": "that $8,000 year"}],
+  punch=["Clients can feel it", "is not quitting", "When's your lease up", "running a plan"],
+  fixes=[{"find": "bare-bone", "to": "bare-bones"}, {"find": "one pager", "to": "one-pager|"}, {"find": "agent seller", "to": "agent's|seller"}],
+  g=[{"type": "stat", "at": "In their first", "until": "before expenses", "text": "$8,000", "label": "Typical 2025 income for agents in their first two years"},
+     {"type": "broll", "at": "So you're living", "until": "work starts", "image": B + "sp29-a.png"},
+     DJ("I've never practiced", "who have"),
+     *step(1, "step one", "KNOW YOUR RUNWAY", "Know your runway, to the month", "is not quitting", ),
+     *step(2, "step two", "DO RENTALS NOW", "Do rentals now", "90 days early"),
+     {"type": "broll", "at": "Renters can sign", "until": "or a month", "image": B + "sp29-b.png"},
+     {"type": "bubble", "at": "When's your lease", "dur": 3.2, "text": "When's your lease up?", "label": "ASK EVERY RENTER"},
+     *step(3, "Step three", "SIT THE OPEN HOUSE", "Sit the open house nobody wants", "not your listing"),
+     bub("can I hold an", "by 6", "Can I hold your listing open Sunday? I'll set up, sit it, and send you feedback by six.", "TEXT THE AGENT"),
+     {"type": "banner", "at": "Skip this", "until": "bank account", "tag": "SKIP IT", "text": "Decisions made with an empty bank account"},
+     {"type": "banner", "at": "Do it and", "until": "running a plan", "tag": "DO IT", "text": "You know your number and your date"},
+     *ends("The free one", "The runway math and both texts.")])
+V["30"] = dict(t="12.25", slug="feel-like-a-fraud",
+  cuts=[{"from": "So step two say it before", "keep": "Step two say it before", "skip": 5}],
+  punch=["You still feel like a fraud", "but you can", "it sounds honest", "make it you"],
+  fixes=[{"find": "and it's 2026", "to": "in|its|2026"}, {"find": "know they're building", "to": "know|their|building"}, {"find": "four o 'clock", "to": "four|o'clock,|"}, {"find": "one pager", "to": "one-pager|"}],
+  g=[{"type": "stat", "at": "Two in three", "until": "to a veteran", "text": "2 IN 3", "label": "first-time buyers interview only one agent"},
+     {"type": "broll", "at": "You count your months", "until": "doing this", "image": B + "sp30-a.png"},
+     DJ("I've never practiced", "who have"),
+     *step(1, "Step one", "OWN ONE BUILDING", "Own one building", "but you can"),
+     {"type": "broll", "at": "Pick one condo", "until": "sales price", "image": B + "sp30-b.png"},
+     *step(2, "Step two", "SAY IT FIRST", "Say it before they ask", "like you're hiding"),
+     bub("I've been licensed", "last two years", "I've been licensed for a few months. Here's what that means for you. You're one of a few clients, not one of 30. My managing broker checks every contract I write."),
+     *step(3, "step three", "KEEP A 'DIDN'T KNOW' LIST", "Keep a list of what you didn't know", "next client"),
+     bub("I don't know I'll", "by four", "I don't know. I'll have it for you by four o'clock."),
+     {"type": "banner", "at": "skip this", "until": "nobody asks", "tag": "SKIP IT", "text": "You keep hoping nobody asks"},
+     {"type": "banner", "at": "Do it and", "until": "faking it", "tag": "DO IT", "text": "You know one building better than the veterans"},
+     *ends("The free one", "The full script for step two.")])
+for n, v in V.items():
+    os.makedirs(f"{E}/sp{n}", exist_ok=True)
+    cfg = {"name": f"SP-{n}-{v['slug']}", "src": src(v["t"]), "src_w": 1620, "src_h": 1080, "face": [0.463, 0.45],
+           "words": f"{E}/../full/words/SP-{n}.json", "work": f"{E}/sp{n}/work", "out_dir": f"{E}/sp{n}/out",
+           "pad_pre": 0.16, "pad_post": 0.12, "fillers": f"{E}/../full/fillers/SP-{n}.json", "cuts": v["cuts"], "punch": v["punch"], "fix_phrases": v["fixes"],
+           "versions": [{"name": "youtube"}, {"name": "page"}], "graphics": v["g"]}
+    cfg["graphics"][0]["source"] = SRC[n]
+    if n in ("25", "29"): cfg["long_pre"] = 0.34
+    json.dump(cfg, open(f"{E}/sp{n}/config.json", "w"), indent=1)
+print("ok")
