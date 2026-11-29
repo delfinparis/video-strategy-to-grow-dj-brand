@@ -1704,7 +1704,22 @@
    "has_body": true,
    "lane": "Agent Tip",
    "ref": "news-briefs/2026-11-25.md (FHFA 2027 conforming loan limit)"
+  },
+  "https://app.notion.com/p/427313fa28928121954edcd9becef51d": {
+   "has_body": true,
+   "lane": "Broker Problems",
+   "ref": "scripts/broker-problems/BP-036-a-file-not-a-room.md"
+  },
+  "https://app.notion.com/p/427313fa289281318c63dda41385f4f3": {
+   "has_body": true,
+   "lane": "Broker Problems",
+   "ref": "scripts/broker-problems/BP-037-you-know-it-by-the-month.md"
+  },
+  "https://app.notion.com/p/427313fa2892814f817acdf162f88266": {
+   "has_body": true,
+   "lane": "Broker Problems",
+   "ref": "scripts/broker-problems/BP-038-if-it-was-ever-loyalty.md"
   }
  },
- "updated": "2026-11-28"
+ "updated": "2026-11-29"
 }
