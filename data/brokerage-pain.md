@@ -352,25 +352,33 @@ D.J. rules on it, this flavor runs only when the take lane yields.
 **Register:** brand tax.
 **The pain:** the split is known as a percentage and has never once been converted into a
 dollar figure with a year attached. Percentages do not feel like money. $18,000 does.
-**Receipt: VERIFIED by direct query 2026-08-18.** Illinois IDFPR professional license database,
-Socrata dataset `pzzh-kp68` at data.illinois.gov. Active licenses, Chicago IL address:
+**Receipt: VERIFIED by direct query, re-verified 2026-11-29.** Illinois IDFPR professional
+license database, Socrata dataset `pzzh-kp68` at data.illinois.gov. Active licenses,
+`city='CHICAGO' AND state='IL' AND license_status='ACTIVE'`, grouped on `description`:
 
-| | |
-|---|---|
-| Real Estate Broker Corporation | 735 |
-| Real Estate Limited Liability Firm | 738 |
-| Real Estate Broker Partnership | 7 |
-| **Brokerage companies, total** | **1,480** |
-| Licensed Real Estate Managing Brokers | 3,125 |
-| Licensed Real Estate Brokers | 11,414 |
+| | 2026-11-29 | 2026-08-18 |
+|---|---|---|
+| Licensed Real Estate Broker Corporation | 966 | 735 |
+| Licensed Real Estate Limited Liability Firm | 921 | 738 |
+| Licensed Real Estate Broker Partnership | 5 | 7 |
+| **Brokerage companies, total** | **1,892** | 1,480 |
+| Licensed Real Estate Managing Brokers | 3,754 | 3,125 |
+| Licensed Real Estate Brokers | 14,428 | 11,414 |
+
+**1,480 is stale and may not be spoken.** The 2026-11-29 re-verification returned 1,892, a
+28 percent move in three months, so the August figure is wrong as of today. Every count in
+this entry is live data and **the only figure that may go on camera is one queried the morning
+of filming.** The query is above; `license_type='REAL ESTATE'` plus the three company
+descriptions reproduces the total.
 
 **The limit, and it is a hard one.** Spot-checking the Chicago corporation names returns
 property management firms, commercial shops, and at least one industry data cooperative.
-**These 1,480 are not all one-person residential sales brokerages and no script may say they
-are.** The provable claim is that 1,480 licensed brokerage companies exist and a viewer can
-name about twelve. "1,480 solo agents" is false and the list is public.
+**These are not all one-person residential sales brokerages and no script may say they are.**
+The provable claim is that this many licensed brokerage companies exist and a viewer can name
+about twelve. "1,892 solo agents" is false and the list is public. **The limit goes in the
+spoken line, not only in the Data Source block.**
 
-**Live data.** The number moves. Re-run the query the morning of filming.
+**Live data.** The number moves, and it has. Re-run the query the morning of filming.
 
 **What was cut.** D.J.'s original rant said "over 2,000 agents in Chicago who self sponsor."
 IDFPR carries no self-sponsorship field and the figure is not verifiable as stated. 1,480 was
@@ -419,7 +427,10 @@ and it is correct for the objective. Do not strengthen it.
 monthly fee structure instead of a split; (3) the same performance run on a cap. **Each new
 angle needs its own exemplars** -- reusing Pekarsky and Laricy every time turns two people into
 a bit.
-**Status:** angle 1 used in BP-005. Angles 2 and 3 open.
+**Status:** angle 1 used in BP-005, re-cut as BP-013 (2026-09-24). **Angle 2 used in BP-037
+(2026-12-03), the monthly fee structure, no figure spoken.** Angle 3, the cap, is open but
+should not run close behind an A2 script: A2 ran 2026-11-20 in BP-032 and a cap video repeats
+the substance even though the entry differs. Angle 3 still needs its own exemplars.
 
 ### E2. Itemize what the split actually buys
 **Register:** brand tax.
@@ -466,8 +477,11 @@ due diligence on your own business, and a firm that would punish you for asking 
 the question.
 **Rung:** 2.
 **Heat check:** heat 3, and keep it there. This must never sound like a dare.
-**Status:** open. **Recommended fourth script in the lane** -- run it once BP-001 through
-BP-003 have established that D.J. names problems without selling anything.
+**Status:** the market-rate half used in BP-004, re-cut as BP-014 (2026-09-25). **The spine,
+the punishment test, used in BP-038 (2026-12-04).** The entry is substantially finished: what
+remains is the due-diligence framing, which is a carousel rather than a video. **D2 and D3 are
+both blocked on D.J., so the next Permission Slip slot in early January has nothing cleared
+for it.**
 
 ### D2. I run a brokerage and my agents should be looking too
 **The pain:** the suspicion that anyone raising these questions is recruiting.
@@ -560,8 +574,9 @@ partly for this and is training off YouTube anyway.
 **Receipt: not needed for the scene.** Recognition, not statistics. **Receipt: NEEDED** for any
 claim about what a private coach costs; do not put a coaching price range on camera without a
 named source. Run the comparison on the viewer's own split number instead.
-**Angles open:** (1) the replay; (2) "coaching" versus "content"; (3) the coach you could have
-hired with the split.
+**Angles open:** (1) the replay, used in BP-012 (2026-09-22); (2) "coaching" versus "content",
+used in BP-036 (2026-12-01); (3) the coach you could have hired with the split, **open**, and it
+should not run in the same week as an E1 arithmetic script.
 **Rung:** 2 (find out what a real coach charges, then look at your annual split again).
 **Status:** open. Pairs with B6.
 
@@ -667,6 +682,9 @@ carousel on the same entry count as **one** use, not two. Rows are written by
 | 2026-11-24 | F2 | The Brand Tax | 2 | scripts/broker-problems/BP-033-nobody-breaks-out-the-bill.md | video |
 | 2026-11-26 | C1 | The Silence | 1 | scripts/broker-problems/BP-034-when-nothing-was-wrong.md | video |
 | 2026-11-27 | B6 | The Thing That Doesn't Make Sense | 2 | scripts/broker-problems/BP-035-available-to-who.md | video |
+| 2026-12-01 | F3 | The Brand Tax | 2 | scripts/broker-problems/BP-036-a-file-not-a-room.md | video |
+| 2026-12-03 | E1/A6 | Run The Math With Me | 2 | scripts/broker-problems/BP-037-you-know-it-by-the-month.md | video |
+| 2026-12-04 | D1 | The Permission Slip | 2 | scripts/broker-problems/BP-038-if-it-was-ever-loyalty.md | video |
 
 ## Rejected
 
