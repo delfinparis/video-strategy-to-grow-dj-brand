@@ -1,0 +1,173 @@
+{
+ "name": "SP-01-i-need-more-leads",
+ "src": "/Users/djparis/Desktop/SP-01-i-need-more-leads-RAW.mov",
+ "src_w": 1620,
+ "src_h": 1080,
+ "face": [
+  0.463,
+  0.45
+ ],
+ "words": "../full/words/SP-01.json",
+ "work": "sp01/work",
+ "out_dir": "sp01/out",
+ "cuts": [
+  {
+   "from": "Step three every reply gets",
+   "keep": "Step three every reply gets one more"
+  }
+ ],
+ "punch": [
+  "It's not your fault",
+  "Stop at 50",
+  "Everybody knows somebody",
+  "You stop chasing"
+ ],
+ "fix_phrases": [
+  {
+   "find": "agents business",
+   "to": "agent's|business"
+  },
+  {
+   "find": "and it's 2026",
+   "to": "in|its|2026"
+  },
+  {
+   "find": "one pager",
+   "to": "one-pager|"
+  }
+ ],
+ "versions": [
+  {
+   "name": "youtube"
+  },
+  {
+   "name": "page"
+  }
+ ],
+ "graphics": [
+  {
+   "type": "stat",
+   "at": "Half a typical",
+   "until": "from strangers",
+   "text": "50%",
+   "label": "of a typical agent's business comes from past clients and their referrals",
+   "source": "NAR 2026 Member Profile"
+  },
+  {
+   "type": "broll",
+   "at": "pay for strangers",
+   "until": "bad at this",
+   "image": "/private/tmp/claude-501/-Users-djparis/eab88126-8cf5-4662-9872-b4c2e997b787/scratchpad/edit/broll/sp01-tired.png"
+  },
+  {
+   "type": "broll",
+   "at": "Your next deals",
+   "until": "in months",
+   "image": "/private/tmp/claude-501/-Users-djparis/eab88126-8cf5-4662-9872-b4c2e997b787/scratchpad/edit/broll/sp01-phone.png"
+  },
+  {
+   "type": "lower",
+   "at": "I've personally never",
+   "until": "So here's the plan",
+   "title": "D.J. PARIS",
+   "sub": "Host, Keeping It Real Podcast. 700+ agent interviews."
+  },
+  {
+   "type": "card",
+   "at": "Step one",
+   "dur": 1.3,
+   "tag": "STEP 1",
+   "text": "LIST 50 NAMES"
+  },
+  {
+   "type": "banner",
+   "at": "Step one",
+   "offset": 1.3,
+   "until": "next month",
+   "tag": "STEP 1",
+   "text": "List 50 names from your phone"
+  },
+  {
+   "type": "card",
+   "at": "step two",
+   "dur": 1.3,
+   "tag": "STEP 2",
+   "text": "TEXT 10 A DAY"
+  },
+  {
+   "type": "banner",
+   "at": "step two",
+   "offset": 1.3,
+   "until": "No pitch after that",
+   "tag": "STEP 2",
+   "text": "Text 10 a day for 5 days"
+  },
+  {
+   "type": "bubble",
+   "at": "Hey quick one",
+   "until": "Either way is fine",
+   "text": "Hey, quick one. Want me to run what your place is worth now? Either way is fine.",
+   "label": "TEXT THIS"
+  },
+  {
+   "type": "bubble",
+   "at": "Rents keep going",
+   "until": "same money",
+   "text": "Rents keep going up. Want me to see what a mortgage costs for the same money?",
+   "label": "IF THEY RENT"
+  },
+  {
+   "type": "card",
+   "at": "Step three",
+   "dur": 1.3,
+   "tag": "STEP 3",
+   "text": "ONE MORE QUESTION"
+  },
+  {
+   "type": "banner",
+   "at": "Step three",
+   "offset": 1.3,
+   "until": "looking to move right now",
+   "tag": "STEP 3",
+   "text": "Ask one more question"
+  },
+  {
+   "type": "bubble",
+   "at": "Who's the last",
+   "until": "from there",
+   "text": "Who's the last person who complained to you about their place? Just a first name. I'll take it from there.",
+   "label": "ASK THIS"
+  },
+  {
+   "type": "banner",
+   "at": "skip this",
+   "until": "this year",
+   "tag": "SKIP IT",
+   "text": "Next year looks like this year"
+  },
+  {
+   "type": "banner",
+   "at": "Do it and",
+   "until": "anyone for anything",
+   "tag": "DO IT",
+   "text": "People who already like you text back"
+  },
+  {
+   "type": "end",
+   "version": "youtube",
+   "at": "The free one",
+   "text": "FREE ONE-PAGER",
+   "sub": "Every word, step by step. Link in the description."
+  },
+  {
+   "type": "end",
+   "version": "page",
+   "at": "The free one",
+   "text": "FREE ONE-PAGER",
+   "sub": "Every word, step by step. Grab it on this page."
+  }
+ ],
+ "pad_pre": 0.16,
+ "pad_post": 0.12,
+ "fillers": "/private/tmp/claude-501/-Users-djparis/eab88126-8cf5-4662-9872-b4c2e997b787/scratchpad/full/fillers/SP-01.json"
+}

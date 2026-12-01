@@ -1,0 +1,171 @@
+{
+ "name": "SP-29-burning-savings",
+ "src": "/Users/djparis/Desktop/SP-29-burning-savings-RAW.mov",
+ "src_w": 1620,
+ "src_h": 1080,
+ "face": [
+  0.463,
+  0.45
+ ],
+ "words": "/private/tmp/claude-501/-Users-djparis/eab88126-8cf5-4662-9872-b4c2e997b787/scratchpad/edit/../full/words/SP-29.json",
+ "work": "/private/tmp/claude-501/-Users-djparis/eab88126-8cf5-4662-9872-b4c2e997b787/scratchpad/edit/sp29/work",
+ "out_dir": "/private/tmp/claude-501/-Users-djparis/eab88126-8cf5-4662-9872-b4c2e997b787/scratchpad/edit/sp29/out",
+ "pad_pre": 0.16,
+ "pad_post": 0.12,
+ "fillers": "/private/tmp/claude-501/-Users-djparis/eab88126-8cf5-4662-9872-b4c2e997b787/scratchpad/edit/../full/fillers/SP-29.json",
+ "cuts": [
+  {
+   "from": "Then check",
+   "keep": "the check always"
+  },
+  {
+   "from": "That's $8,000",
+   "keep": "that $8,000 year"
+  }
+ ],
+ "punch": [
+  "Clients can feel it",
+  "is not quitting",
+  "When's your lease up",
+  "running a plan"
+ ],
+ "fix_phrases": [
+  {
+   "find": "bare-bone",
+   "to": "bare-bones"
+  },
+  {
+   "find": "one pager",
+   "to": "one-pager|"
+  },
+  {
+   "find": "agent seller",
+   "to": "agent's|seller"
+  }
+ ],
+ "versions": [
+  {
+   "name": "youtube"
+  },
+  {
+   "name": "page"
+  }
+ ],
+ "graphics": [
+  {
+   "type": "stat",
+   "at": "In their first",
+   "until": "before expenses",
+   "text": "$8,000",
+   "label": "Typical 2025 income for agents in their first two years",
+   "source": "NAR 2026 Member Profile"
+  },
+  {
+   "type": "broll",
+   "at": "So you're living",
+   "until": "work starts",
+   "image": "/private/tmp/claude-501/-Users-djparis/eab88126-8cf5-4662-9872-b4c2e997b787/scratchpad/edit/broll/sp29-a.png"
+  },
+  {
+   "type": "lower",
+   "at": "I've never practiced",
+   "until": "who have",
+   "title": "D.J. PARIS",
+   "sub": "Host, Keeping It Real Podcast. 700+ agent interviews."
+  },
+  {
+   "type": "card",
+   "at": "step one",
+   "dur": 1.3,
+   "tag": "STEP 1",
+   "text": "KNOW YOUR RUNWAY"
+  },
+  {
+   "type": "banner",
+   "at": "step one",
+   "offset": 1.3,
+   "until": "is not quitting",
+   "tag": "STEP 1",
+   "text": "Know your runway, to the month"
+  },
+  {
+   "type": "card",
+   "at": "step two",
+   "dur": 1.3,
+   "tag": "STEP 2",
+   "text": "DO RENTALS NOW"
+  },
+  {
+   "type": "banner",
+   "at": "step two",
+   "offset": 1.3,
+   "until": "90 days early",
+   "tag": "STEP 2",
+   "text": "Do rentals now"
+  },
+  {
+   "type": "broll",
+   "at": "Renters can sign",
+   "until": "or a month",
+   "image": "/private/tmp/claude-501/-Users-djparis/eab88126-8cf5-4662-9872-b4c2e997b787/scratchpad/edit/broll/sp29-b.png"
+  },
+  {
+   "type": "bubble",
+   "at": "When's your lease",
+   "dur": 3.2,
+   "text": "When's your lease up?",
+   "label": "ASK EVERY RENTER"
+  },
+  {
+   "type": "card",
+   "at": "Step three",
+   "dur": 1.3,
+   "tag": "STEP 3",
+   "text": "SIT THE OPEN HOUSE"
+  },
+  {
+   "type": "banner",
+   "at": "Step three",
+   "offset": 1.3,
+   "until": "not your listing",
+   "tag": "STEP 3",
+   "text": "Sit the open house nobody wants"
+  },
+  {
+   "type": "bubble",
+   "at": "can I hold an",
+   "until": "by 6",
+   "text": "Can I hold your listing open Sunday? I'll set up, sit it, and send you feedback by six.",
+   "label": "TEXT THE AGENT"
+  },
+  {
+   "type": "banner",
+   "at": "Skip this",
+   "until": "bank account",
+   "tag": "SKIP IT",
+   "text": "Decisions made with an empty bank account"
+  },
+  {
+   "type": "banner",
+   "at": "Do it and",
+   "until": "running a plan",
+   "tag": "DO IT",
+   "text": "You know your number and your date"
+  },
+  {
+   "type": "end",
+   "version": "youtube",
+   "at": "The free one",
+   "text": "FREE ONE-PAGER",
+   "sub": "The runway math and both texts. Link in the description."
+  },
+  {
+   "type": "end",
+   "version": "page",
+   "at": "The free one",
+   "text": "FREE ONE-PAGER",
+   "sub": "The runway math and both texts. Grab it on this page."
+  }
+ ],
+ "long_pre": 0.34
+}

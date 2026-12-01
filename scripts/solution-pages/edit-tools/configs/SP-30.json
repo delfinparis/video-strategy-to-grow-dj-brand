@@ -1,0 +1,171 @@
+{
+ "name": "SP-30-feel-like-a-fraud",
+ "src": "/Users/djparis/Desktop/SP-30-feel-like-a-fraud-RAW.mov",
+ "src_w": 1620,
+ "src_h": 1080,
+ "face": [
+  0.463,
+  0.45
+ ],
+ "words": "/private/tmp/claude-501/-Users-djparis/eab88126-8cf5-4662-9872-b4c2e997b787/scratchpad/edit/../full/words/SP-30.json",
+ "work": "/private/tmp/claude-501/-Users-djparis/eab88126-8cf5-4662-9872-b4c2e997b787/scratchpad/edit/sp30/work",
+ "out_dir": "/private/tmp/claude-501/-Users-djparis/eab88126-8cf5-4662-9872-b4c2e997b787/scratchpad/edit/sp30/out",
+ "pad_pre": 0.16,
+ "pad_post": 0.12,
+ "fillers": "/private/tmp/claude-501/-Users-djparis/eab88126-8cf5-4662-9872-b4c2e997b787/scratchpad/edit/../full/fillers/SP-30.json",
+ "cuts": [
+  {
+   "from": "So step two say it before",
+   "keep": "Step two say it before",
+   "skip": 5
+  }
+ ],
+ "punch": [
+  "You still feel like a fraud",
+  "but you can",
+  "it sounds honest",
+  "make it you"
+ ],
+ "fix_phrases": [
+  {
+   "find": "and it's 2026",
+   "to": "in|its|2026"
+  },
+  {
+   "find": "know they're building",
+   "to": "know|their|building"
+  },
+  {
+   "find": "four o 'clock",
+   "to": "four|o'clock,|"
+  },
+  {
+   "find": "one pager",
+   "to": "one-pager|"
+  }
+ ],
+ "versions": [
+  {
+   "name": "youtube"
+  },
+  {
+   "name": "page"
+  }
+ ],
+ "graphics": [
+  {
+   "type": "stat",
+   "at": "Two in three",
+   "until": "to a veteran",
+   "text": "2 IN 3",
+   "label": "first-time buyers interview only one agent",
+   "source": "NAR 2026 Profile of Home Buyers and Sellers"
+  },
+  {
+   "type": "broll",
+   "at": "You count your months",
+   "until": "doing this",
+   "image": "/private/tmp/claude-501/-Users-djparis/eab88126-8cf5-4662-9872-b4c2e997b787/scratchpad/edit/broll/sp30-a.png"
+  },
+  {
+   "type": "lower",
+   "at": "I've never practiced",
+   "until": "who have",
+   "title": "D.J. PARIS",
+   "sub": "Host, Keeping It Real Podcast. 700+ agent interviews."
+  },
+  {
+   "type": "card",
+   "at": "Step one",
+   "dur": 1.3,
+   "tag": "STEP 1",
+   "text": "OWN ONE BUILDING"
+  },
+  {
+   "type": "banner",
+   "at": "Step one",
+   "offset": 1.3,
+   "until": "but you can",
+   "tag": "STEP 1",
+   "text": "Own one building"
+  },
+  {
+   "type": "broll",
+   "at": "Pick one condo",
+   "until": "sales price",
+   "image": "/private/tmp/claude-501/-Users-djparis/eab88126-8cf5-4662-9872-b4c2e997b787/scratchpad/edit/broll/sp30-b.png"
+  },
+  {
+   "type": "card",
+   "at": "Step two",
+   "dur": 1.3,
+   "tag": "STEP 2",
+   "text": "SAY IT FIRST"
+  },
+  {
+   "type": "banner",
+   "at": "Step two",
+   "offset": 1.3,
+   "until": "like you're hiding",
+   "tag": "STEP 2",
+   "text": "Say it before they ask"
+  },
+  {
+   "type": "bubble",
+   "at": "I've been licensed",
+   "until": "last two years",
+   "text": "I've been licensed for a few months. Here's what that means for you. You're one of a few clients, not one of 30. My managing broker checks every contract I write.",
+   "label": "SAY THIS"
+  },
+  {
+   "type": "card",
+   "at": "step three",
+   "dur": 1.3,
+   "tag": "STEP 3",
+   "text": "KEEP A 'DIDN'T KNOW' LIST"
+  },
+  {
+   "type": "banner",
+   "at": "step three",
+   "offset": 1.3,
+   "until": "next client",
+   "tag": "STEP 3",
+   "text": "Keep a list of what you didn't know"
+  },
+  {
+   "type": "bubble",
+   "at": "I don't know I'll",
+   "until": "by four",
+   "text": "I don't know. I'll have it for you by four o'clock.",
+   "label": "SAY THIS"
+  },
+  {
+   "type": "banner",
+   "at": "skip this",
+   "until": "nobody asks",
+   "tag": "SKIP IT",
+   "text": "You keep hoping nobody asks"
+  },
+  {
+   "type": "banner",
+   "at": "Do it and",
+   "until": "faking it",
+   "tag": "DO IT",
+   "text": "You know one building better than the veterans"
+  },
+  {
+   "type": "end",
+   "version": "youtube",
+   "at": "The free one",
+   "text": "FREE ONE-PAGER",
+   "sub": "The full script for step two. Link in the description."
+  },
+  {
+   "type": "end",
+   "version": "page",
+   "at": "The free one",
+   "text": "FREE ONE-PAGER",
+   "sub": "The full script for step two. Grab it on this page."
+  }
+ ]
+}
