@@ -1719,7 +1719,17 @@
    "has_body": true,
    "lane": "Broker Problems",
    "ref": "scripts/broker-problems/BP-038-if-it-was-ever-loyalty.md"
+  },
+  "https://app.notion.com/p/429313fa289281209aa2db882fd367b9": {
+   "has_body": true,
+   "lane": "Agent Tip",
+   "ref": "web research 2026-12-01 (no news brief today): Illinois HB 3564 rental fee transparency, eff. 2027-01-01"
+  },
+  "https://app.notion.com/p/429313fa289281408be5ed637da9f894": {
+   "has_body": true,
+   "lane": "Agent Tip",
+   "ref": "web research 2026-12-01 (no news brief today): Illinois PA 104-0734 condo collection policy, eff. 2027-01-01"
   }
  },
- "updated": "2026-11-30"
+ "updated": "2026-12-01"
 }
