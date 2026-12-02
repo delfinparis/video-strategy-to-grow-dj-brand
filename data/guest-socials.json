@@ -291,11 +291,11 @@
   "chris-linsell": {
     "instagram": null,
     "tiktok": null,
-    "linkedin": null,
+    "linkedin": "https://www.linkedin.com/in/chris-linsell/",
     "facebook": null,
     "youtube": null,
     "website": null,
-    "notes": "Episode names him Chief Marketing Officer at The Mitten Group, Traverse City, Michigan, two-time Inman Marketing All-Star. No link, URL, or handle in the episode analysis record or transcript (checked for him stating a handle on air; none). No episode show-notes page with outbound links was reachable to check next. Web search for \"Chris Linsell\" surfaces a different, well-documented real estate-marketing Chris Linsell (Director of Content at Luxury Presence, former Senior Writer at The Close, named an Inman Marketing All-Star), whose bio never mentions The Mitten Group or Traverse City. Separately confirmed The Mitten Real Estate Group is a real Traverse City brokerage, but its agent rosters found today (TJ Shimek, Aubrey Vandemark, Casey Clark, Tyler Baer, Sam Flamont) do not list a Chris Linsell, and nothing found ties the Luxury Presence Chris Linsell to that brokerage. The two bios conflict and nothing seen today resolves whether they are the same person. VERIFY before posting on every platform -- none found, none guessed.",
+    "notes": "LinkedIn verified from the 2026-11-30 episode description HTML (episodes.json full_description), which links his name directly to https://www.linkedin.com/in/chris-linsell/ and says 'Please follow Chris on LinkedIn.' The episode image alt text 'Chris Linsell TheClose.com' confirms he is the same Chris Linsell known from The Close / Luxury Presence content work -- this resolves the previous conflict note. Guest is listed as Chief Marketing Officer at The Mitten Group, Traverse City, Michigan, two-time Inman Marketing All-Star. No Instagram, TikTok, Facebook, or YouTube handle found in the episode or via web search -- not guessed. LinkedIn only. Verified 2026-12-02.",
     "episode_date": "2026-11-30"
   }
 }
