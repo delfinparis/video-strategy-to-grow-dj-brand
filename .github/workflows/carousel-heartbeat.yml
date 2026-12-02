@@ -55,6 +55,8 @@ jobs:
           GOOGLE_OAUTH_REFRESH_TOKEN: ${{ secrets.GOOGLE_OAUTH_REFRESH_TOKEN }}
           DRIVE_CAROUSELS_FOLDER_ID: ${{ secrets.DRIVE_CAROUSELS_FOLDER_ID }}
           DRIVE_KIRP_FOLDER_ID: ${{ secrets.DRIVE_KIRP_FOLDER_ID }}
-        # Chicago date, not UTC: late scheduled runs that slip past midnight UTC
-        # would otherwise audit tomorrow's decks (see check_heartbeat.py).
-        run: python3 scripts/drive_audit.py --date "$(TZ=America/Chicago date +%F)"
+        # Same date the heartbeat step holds the watchdog to: the Chicago date of
+        # the last morning that was due. A run GitHub started late, before this
+        # morning's decks exist, audits yesterday's instead (see due_date in
+        # check_heartbeat.py).
+        run: python3 scripts/drive_audit.py --date "$(python3 scripts/check_heartbeat.py --print-date)"

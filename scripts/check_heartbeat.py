@@ -23,6 +23,7 @@ Exit codes:
 Usage:
     python3 scripts/check_heartbeat.py
     python3 scripts/check_heartbeat.py --today 2026-08-14   # for testing
+    python3 scripts/check_heartbeat.py --print-date         # the morning due now
 """
 
 import argparse
@@ -34,6 +35,28 @@ from zoneinfo import ZoneInfo
 
 BASE_DIR = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 HEARTBEAT = os.path.join(BASE_DIR, "data", "carousel-heartbeat.json")
+CHICAGO = ZoneInfo("America/Chicago")
+
+# The watchdog runs at 14:00 UTC and usually pushes by 14:05. A check that
+# starts before 14:30 UTC on a Chicago day has nothing to look at for that day
+# yet, so it checks the last morning that was due: yesterday's.
+#
+# This matters because GitHub starts scheduled runs very late. The 16:30 UTC
+# run of 2026-11-30 started at 1:10am CT on 12-01, before that morning's decks
+# existed. The 12-01 run started at 8:02am CT on 12-02, 72 seconds before the
+# watchdog pushed "12-02 ok". Both failed although nothing was wrong.
+WATCHDOG_DUE_UTC = datetime.time(14, 30)
+
+
+def due_date(now=None):
+    """The Chicago date of the last carousel morning whose heartbeat is due."""
+    now = now or datetime.datetime.now(datetime.timezone.utc)
+    today = now.astimezone(CHICAGO).date()
+    cutoff = datetime.datetime.combine(today, WATCHDOG_DUE_UTC, tzinfo=datetime.timezone.utc)
+    if now < cutoff:
+        today -= datetime.timedelta(days=1)
+    return today.isoformat()
+
 
 # The watchdog runs at 14:00 UTC and this check at 16:30 UTC, so on a healthy
 # day the stamp is always today's. One day of slack would delay detection by a
@@ -76,12 +99,20 @@ def main():
         description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter
     )
     ap.add_argument("--today", help="override today's date, for testing")
+    ap.add_argument(
+        "--print-date", action="store_true",
+        help="print the date this check would hold the watchdog to, and exit",
+    )
     args = ap.parse_args()
 
     # Chicago date, not UTC: GitHub often starts scheduled runs hours late, and
     # a run that slips past midnight UTC (6-7pm CT) would otherwise demand
-    # tomorrow's heartbeat and cry wolf (2026-11-23 through 11-25).
-    today = args.today or datetime.datetime.now(ZoneInfo("America/Chicago")).date().isoformat()
+    # tomorrow's heartbeat and cry wolf (2026-11-23 through 11-25). And not
+    # today's date before the watchdog has had its slot (see due_date).
+    today = args.today or due_date()
+    if args.print_date:
+        print(today)
+        return 0
 
     beat, err = load()
     if err:
