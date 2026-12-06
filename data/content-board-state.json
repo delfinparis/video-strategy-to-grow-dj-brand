@@ -1739,7 +1739,22 @@
    "has_body": true,
    "lane": "Agent Tip",
    "ref": "web research 2026-12-04 (no news brief today): Illinois PA 104-0479 rental fee ad disclosure, eff. 2027-01-01"
+  },
+  "https://app.notion.com/p/42e313fa2892810ca20ce15391265eb2": {
+   "has_body": true,
+   "lane": "Broker Problems",
+   "ref": "scripts/broker-problems/BP-041-you-didnt-pick-it.md"
+  },
+  "https://app.notion.com/p/42e313fa28928197a5a7ea095b43dd93": {
+   "has_body": true,
+   "lane": "Broker Problems",
+   "ref": "scripts/broker-problems/BP-040-five-things.md"
+  },
+  "https://app.notion.com/p/42e313fa289281a38d93fed2e4be64be": {
+   "has_body": true,
+   "lane": "Broker Problems",
+   "ref": "scripts/broker-problems/BP-039-the-name-they-cant-say.md"
   }
  },
- "updated": "2026-12-05"
+ "updated": "2026-12-06"
 }
