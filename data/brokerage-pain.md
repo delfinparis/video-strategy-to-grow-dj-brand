@@ -685,6 +685,9 @@ carousel on the same entry count as **one** use, not two. Rows are written by
 | 2026-12-01 | F3 | The Brand Tax | 2 | scripts/broker-problems/BP-036-a-file-not-a-room.md | video |
 | 2026-12-03 | E1/A6 | Run The Math With Me | 2 | scripts/broker-problems/BP-037-you-know-it-by-the-month.md | video |
 | 2026-12-04 | D1 | The Permission Slip | 2 | scripts/broker-problems/BP-038-if-it-was-ever-loyalty.md | video |
+| 2026-12-08 | F5 | The Brand Tax | 2 | scripts/broker-problems/BP-039-the-name-they-cant-say.md | video |
+| 2026-12-10 | E2 | Run The Math With Me | 2 | scripts/broker-problems/BP-040-five-things.md | video |
+| 2026-12-11 | A3 | The Slow Leak | 2 | scripts/broker-problems/BP-041-you-didnt-pick-it.md | video |
 
 ## Rejected
 
