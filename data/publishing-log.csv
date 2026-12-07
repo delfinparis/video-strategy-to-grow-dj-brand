@@ -156,6 +156,11 @@ unknown-date,REVIEW-no-match,,auto-match failed; YT 'no title retrieved'; vid q4
 2026-10-14,NF-073-renting-is-not-throwing-money-away,,auto-matched from YT [med]; vid cMW57XZDDx8; topic match -- 'Is Renting Throwing Money Away?' aligns with NF-073 'Stop Telling Renters They're Throwing Money Away'
 2026-10-18,STUPID-014-you-keep-calling-a-texter,,auto-matched from YT [high]; vid mNZDGaYQtzA; exact title match
 2026-10-18,REVIEW-no-match,,auto-match failed; YT 'Your Listing Photos Were Edited And Nobody Disclosed It'; vid H58fhe7K0oU; no matching script -- AI-photo-disclosure walk-and-talk not found in repo
+2026-12-01,REVIEW-no-match,,auto-match failed; YT '2027 Real Estate Agent Business Planning Workshop'; vid f2VufJJDdaA; no event-promo script for this workshop in repo
+2026-12-02,REVIEW-no-match,,auto-match failed; YT 'Overpricing a listing hurts the seller!'; vid ruBzPvcPwjk; NF-061-thirty-day-stigma is same topic but different title -- cannot confirm without transcript
+2026-12-02,REVIEW-no-match,,auto-match failed; YT 'Your 2027 Business Plan Sucks'; vid Qk0EmBXhMdg; no matching script found in repo
+2026-12-03,STUPID-015-you-only-asked-for-the-wish-list,,auto-matched from YT [high]; vid DS7daCdMuG4; 'Ask Buyers About Their Life -- Not Just the Wish List' + shared 'wish list' phrase aligns with STUPID-015 'You Only Asked For The Wish List'
+2026-12-05,REVIEW-no-match,,auto-match failed; YT 'Your 2027 Business Plan Sucks (Heres the Fix)'; vid i7nlzJ4dzGQ; no matching script -- possible 055 series but titles too different to confirm
 unknown-date,NF-078-phone-photos-cost-listings,,auto-matched from YT [high]; vid qN1CiBG_iFY; exact title match -- 'Phone Photos Are Costing Agents Listings'; upload date unavailable -- YT rate-limited
 unknown-date,BP-023-you-leave-they-stay,,auto-matched from YT [med]; vid 48UmvgeVBY4; YT title 'Your Client Reviews Stay When You Leave' aligns with BP-023 hook -- 'you leave they stay' and 'reviews aren't yours'; upload date unavailable -- YT rate-limited
 unknown-date,NF-073-renting-is-not-throwing-money-away,,auto-matched from YT [med]; vid hq151Y0Qw3Q; YT title 'Is Renting Throwing Money Away? Not in Chicago' -- NF-073 Chicago renting script; possible re-post (cMW57XZDDx8 also matched NF-073); upload date unavailable -- YT rate-limited
