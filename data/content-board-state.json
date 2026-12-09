@@ -1754,7 +1754,17 @@
    "has_body": true,
    "lane": "Broker Problems",
    "ref": "scripts/broker-problems/BP-039-the-name-they-cant-say.md"
+  },
+  "https://app.notion.com/p/431313fa28928150b5eac078c3362d13": {
+   "has_body": true,
+   "lane": "Agent Tip",
+   "ref": "news-briefs/2026-12-09.md stat tip: Longbridge/HousingWire senior home equity, pub. 2026-12-09"
+  },
+  "https://app.notion.com/p/431313fa289281cf9ae2e1e8533fdf1f": {
+   "has_body": true,
+   "lane": "Agent Tip",
+   "ref": "news-briefs/2026-12-09.md full story list: Redfin November 2026 market report, pub. 2026-12-08"
   }
  },
- "updated": "2026-12-08"
+ "updated": "2026-12-09"
 }
