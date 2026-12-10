@@ -39,6 +39,18 @@ How to read this:
 | Everyone else in her phone | 580 | **11 calls a day**, no gap: "Your list was never the problem. Calling it is." |
 | Breakdown the form gives her | 8 from past clients, 7 from referrals, 7 from people who know her, 5 from people she meets | **5 new people a week** |
 
+### Maria's taps (Boxes 3 to 8)
+
+| Box | Maria |
+|---|---|
+| 3. Calls | Reasons: Home anniversary, Need a vendor for a house project?, Just because. Calls 8:30 to 9:15 |
+| 4. Comments | Facebook and Instagram, Monday to Friday, 7:30 a.m. |
+| 5. Partners | Have: Mortgage Lender. New: Probate Attorney, Divorce Attorney |
+| 6. New people | Open houses (Sat Dec 12, 1:00 p.m.), Kids' school or sports (Sat Dec 12, 9:00 a.m.), Coffee with a partner (Thu Dec 10, 10:00 a.m.) |
+| 7. Videos | Films on Sunday |
+| 8. Commit | Listing presentation. Buddy: "Sarah, Fridays at 10." First call: Aaron Abrams. December: "Pay off my credit card and take the kids to Disney." |
+| Submit | Don't submit Maria |
+
 ---
 
 ## 0:00 to 0:05: Open
@@ -324,6 +336,11 @@ What counts as "meeting" someone? You had a real conversation, they're in your p
 
 Pick up to three places. Then put in a date and a time for this week. An actual date.
 
+**[SCREEN]** For Maria, fill in each place:
+- Host open houses: **Sat Dec 12, 1:00 p.m.**, "Ask my broker which listing I can host"
+- My kids' school or sports: **Sat Dec 12, 9:00 a.m.**, "Talk to two parents at basketball"
+- Coffee with a partner: **Thu Dec 10, 10:00 a.m.**, "Coffee with my lender"
+
 **[PAUSE]** Give them a full minute here.
 
 ---
@@ -385,7 +402,11 @@ Last box. This is the one that makes it real.
 
 **Pick one skill** to get better at in 2027. Listing presentations, pricing, objections, negotiation or follow-up. One.
 
+**[SCREEN]** For Maria, tap "Listing presentation."
+
 **Your accountability buddy.** Another agent you trust. Ten minutes a week. You tell them your numbers. They tell you theirs. Pick a day and a time.
+
+**[SCREEN]** For Maria, type "Sarah, Fridays at 10."
 
 Here's why: when nobody is watching, you skip. When somebody is watching, you skip less. That's not a stat. That's just people.
 
@@ -403,13 +424,15 @@ And the last one: "If 2027 goes the way I want, by next December I will..."
 
 Not a number. What would you do? Take your family somewhere? Pay off a card? Stop checking your bank account before you buy groceries? Write that.
 
+**[SCREEN]** For Maria, type "Pay off my credit card and take the kids to Disney."
+
 **[PAUSE]** Give them a full minute. Stay quiet.
 
 ---
 
 ## 0:54 to 0:58: Get your week, every Monday
 
-**[SCREEN]** The "Get your week, every Monday" screen.
+**[SCREEN]** The "Get your week, every Monday" screen. Don't submit Maria's plan: it would go into Close as a real lead and get Monday emails. Just point at the fields.
 
 Now here's my favorite part.
 
