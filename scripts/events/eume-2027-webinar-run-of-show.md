@@ -71,7 +71,7 @@ Now here's the good news. Half of the typical agent's business comes from people
 
 So the people who are going to pay you in 2027 are mostly already in your phone. You're just not calling them.
 
-And here's how I know you're not calling them. **88%** of buyers say they'd use their agent again. **88!** But when those buyers bought again, only **24%** went back to the same agent. *(NAR 2026 Profile of Home Buyers and Sellers.)*
+And here's how I know you're not calling them. **88%** of buyers say they'd use their agent again, or recommend them to a friend. **88!** But when those buyers bought again, only **24%** went back to the same agent. *(NAR 2026 Profile of Home Buyers and Sellers.)*
 
 So they liked you. And then they forgot you. Because you never called.
 
@@ -150,7 +150,7 @@ I want to be honest with you about these numbers. These are planning numbers. Th
 We picked conservative numbers on purpose. If you do better, great. Here's the math on the big one, "one deal for every 25 people who know you."
 
 Take 100 people who know you.
-- About **8** of them will buy or sell a home in 2027. *(About 6 in 2025, the slowest year since 1995. We're betting 2027 picks up.)*
+- About **8** of them will buy or sell a home in 2027. *(About 6 in 2025, one of the slowest years in 30 years. We're betting 2027 picks up.)*
 - If you stay in touch every quarter, you get **4** of those 8. Half.
 - So that's **4 deals for every 100 people.** One for every 25.
 
@@ -228,7 +228,7 @@ Maria calls from 8:30 to 9:15, Monday to Friday. 45 minutes.
 
 **[PAUSE]**
 
-One more thing on this screen. It says: "Want to win more than 3 in 10? That's a skill." Remember, we said you win 3 of every 10 people who move. Want to win 5? That's not more calls. That's getting better at the listing appointment and the pricing talk. Ask your brokerage to help you. If your brokerage can't help you with that, that's a different webinar.
+One more thing on this screen. Remember, we said you win half the people who move. Want to win more than half? That's not more calls. That's a skill. That's getting better at the listing appointment and the pricing talk. Ask your brokerage to help you. If your brokerage can't help you with that, that's a different webinar.
 
 ---
 
@@ -302,7 +302,7 @@ And it takes about four months to go from "we're thinking about moving" to closi
 
 So here's the deal. The people you meet in 2027 mostly won't pay you in 2027. They'll pay you in 2028. And 2029. And every year after that.
 
-Out of the 250 people Maria meets this year, she should expect about 1 client in 2027. About 4 or 5 in 2028. About 8 in 2029. And around 10 a year after that, as long as she keeps calling them.
+Out of the 250 people Maria meets this year, she should expect about 1 client in 2027. About 4 in 2028. About 8 in 2029. And around 10 a year after that, as long as she keeps calling them.
 
 **[SCREEN]** Point at the results box.
 
@@ -311,6 +311,10 @@ So when the form says 5 of her deals come from new people, the honest version is
 So where does Maria's money come from in 2027? From the calls. From the people she already knows. That's Box 3.
 
 Your calls pay you this year. The new people pay you next year. You need both. If you only do the calls, you'll run out of people. If you only meet new people, you'll go broke waiting.
+
+**[SCREEN]** Open "What if you meet 250 new people every year?"
+
+And if you do this every year, it stacks. Each year's new people keep paying you in the years after. By 2031, that's about **33 clients a year** from people Maria met. The catch is she has to keep calling all of them. Every year's group adds about 4 calls a day. That's the job.
 
 One exception: open houses. People who walk into an open house are often already shopping. So someone you meet at an open house in January really could buy with you this year.
 
@@ -385,7 +389,7 @@ Last box. This is the one that makes it real.
 
 Here's why: when nobody is watching, you skip. When somebody is watching, you skip less. That's not a stat. That's just people.
 
-If you don't have a buddy, look at the chat. There are [X] agents on this call who also just built this plan. Ask one.
+If you don't have a buddy, look at the chat. Everyone on this call just built this same plan. Ask one of them.
 
 **[PAUSE]**
 
@@ -413,7 +417,7 @@ Put in your name, your email and your cell, and hit submit. You get your plan ri
 
 And then, every Monday morning in 2027, I email you your week. Your calls. How many new people. Which partner to touch. And five video ideas for your market. Then you get a quick text from me letting you know it just landed.
 
-**[FILL: confirm before you say this.]** The first one shows up Monday, January 4.
+The first one shows up Monday, January 4.
 
 So on January 15, when everyone else's plan is dead, yours will be sitting in your inbox. Every week. Annoying you. In a nice way.
 
@@ -421,7 +425,7 @@ So on January 15, when everyone else's plan is dead, yours will be sitting in yo
 
 After you submit, save my number. That way the Monday text shows up with my name and my face, instead of a random number you'll think is a scam. (It's not a scam. Probably the only text you'll get that week that isn't.)
 
-It's free. I'm not selling anything at the end of this. It's never sold to anyone. Just do it.
+It's free. I'm not selling anything at the end of this. Your info is never sold to anyone. Just do it.
 
 **[PAUSE]** Give them two full minutes. Watch the chat.
 
@@ -474,7 +478,7 @@ Never cut: Box 2's "Your list was never the problem," the first call tomorrow, a
 ## Sources
 
 - **NAR 2026 Member Profile:** the typical agent had 9 sides in 2025, worked about 35 hours a week, $59,200 median gross income. Agents with 2 years or less had $8,000. 28% of business repeat, 22% referral. $9,530 median business expenses.
-- **NAR 2026 Profile of Home Buyers and Sellers:** 88% would use their agent again or recommend them. 24% of repeat buyers used the same agent. These are the same numbers used at the December 8 Kale round table.
+- **NAR 2026 Profile of Home Buyers and Sellers:** 88% would use their agent again or recommend them (say both halves on air). 24% of repeat buyers used the same agent. These are the same numbers used at the December 8 Kale round table.
 - **NAR 2025 Profile of Home Buyers and Sellers** (via Virginia Realtors): 66% of sellers hired an agent they knew or were referred to. This one isn't in the script. Use it if someone asks.
 - **New people, by year** (about 1 client per 250 people met in the year you meet them, then about 1 in 55 the next year, 1 in 30 the year after, 1 in 25 after that): our model, not a study. Built on about 6 buy or sell sides per 100 households a year (4.06M existing + about 679K new home sales in 2025, about 129M households), a 4-month lag from start to closing (NAR 10-week median search plus about 6 weeks to close), and a win rate that rises from 15% to 67% the longer they've known you.
 - **8 of 100 people buy or sell in 2027:** D.J.'s forecast. 2025 actual was about 6 sides per 100 households (4.06M existing + about 679K new home sales, about 129M households).
