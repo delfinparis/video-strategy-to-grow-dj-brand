@@ -1,4 +1,14 @@
 {
+  "kelsey-caputo": {
+    "instagram": "https://www.instagram.com/kelseycaputofrinsrealtor",
+    "tiktok": "https://www.tiktok.com/@kelseycaputorealtor",
+    "linkedin": "https://www.linkedin.com/in/kelsey-caputo-190141151/",
+    "facebook": "https://www.facebook.com/share/1Brb61ebV6/",
+    "youtube": null,
+    "website": "https://kelseycaputorealtor.com/about",
+    "notes": "Episode description (keepingitrealpod.com, episode 2026-07-28) links to kelseycaputorealtor.com/about as her own site but carries no social links itself, only an email and phone number. The transcript names her handles at [00:41:32]-[00:42:14] but the auto-transcription is garbled ('Kelsey Caputo friends REALTOR' for Instagram, clearer 'Kelsey Caputo REALTOR' for TikTok), so it was not used as the sole source. Fetched her own website (kelseycaputorealtor.com/about) directly today, 2026-12-12, and read its social footer: Instagram https://www.instagram.com/kelseycaputofrinsrealtor (matches the garbled transcript mishearing -- 'frinsrealtor' is plausibly what the auto-transcript rendered as 'friends realtor'), TikTok https://www.tiktok.com/@kelseycaputorealtor (matches the transcript cleanly), LinkedIn https://www.linkedin.com/in/kelsey-caputo-190141151/, and a Facebook share-link https://www.facebook.com/share/1Brb61ebV6/ (an unusual mobile share-link format rather than a stable profile URL, but it is what her own site footer displays). Direct fetch confirmed HTTP 200 on the Instagram and TikTok links; LinkedIn returned HTTP 999, which is LinkedIn's standard bot-block response to automated fetches and not evidence the profile is wrong -- sourced from her own website, so used as-is. No YouTube link found on her site or in the episode description. Verified 2026-12-12.",
+    "episode_date": "2026-07-28"
+  },
   "allison-zimmerman": {
     "instagram": "https://www.instagram.com/cookeresidential/",
     "tiktok": null,
