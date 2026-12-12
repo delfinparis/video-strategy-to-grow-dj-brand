@@ -1764,7 +1764,17 @@
    "has_body": true,
    "lane": "Agent Tip",
    "ref": "news-briefs/2026-12-09.md full story list: Redfin November 2026 market report, pub. 2026-12-08"
+  },
+  "https://app.notion.com/p/434313fa28928114a99ac82820983d2d": {
+   "has_body": true,
+   "lane": "Agent Tip",
+   "ref": "news-briefs/2026-12-12.md investor share Q3 2026 (BatchData/CJ Patrick), pub. 2026-12-11"
+  },
+  "https://app.notion.com/p/434313fa289281cc968edc181dd839c9": {
+   "has_body": true,
+   "lane": "Agent Tip",
+   "ref": "news-briefs/2026-12-12.md Redfin buyer-seller matching study, pub. 2026-12-11"
   }
  },
- "updated": "2026-12-11"
+ "updated": "2026-12-12"
 }
