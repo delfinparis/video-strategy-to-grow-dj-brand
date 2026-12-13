@@ -85,13 +85,19 @@ for it, and not a dollar of it reaches you.
 **Receipt: VERIFIED 2026-08-18, with a stated limit.** Consumer Policy Center, Stephen Brobeck
 and Wendy Gilch, *"Junk" Fees Charged to Both Home Sellers and Buyers*, published 2026-07-28.
 Administrative fees typically **$400 to $600**, with a full range of **$200 to more than
-$2,000**; the report estimates roughly **$2 billion a year** in aggregate consumer cost. Agent
-estimates collected in the report put it at **30% of listing agents and 60-75% of buyer
-agents** charging one.
+$2,000**; the report estimates roughly **$2 billion a year** in aggregate consumer cost. The
+report also carries **30% of listing agents and 60-75% of buyer agents** charging one.
+**Corrected 2026-12-13 on re-verification for BP-044:** the coverage attributes that split to
+**one unnamed agent's estimate**, not to agent estimates in the plural. It is a single person's
+guess and it is now a **hard block on speaking**, not merely unspoken.
 **The limit, and it must be honored:** the authors state the work is "based largely on
-anecdotal evidence" drawn from agent interviews, social media, and prior trade reporting. The
-$2B figure and the 30% / 60-75% splits are **estimates, not measurements.** Say "a report out
-last month estimates," never "studies show." Do not put the $2B number in a hook.
+anecdotal evidence" owing to a "paucity of collective data" on brokerage fee practices, drawn
+from agent interviews, social media, and prior trade reporting. The $2B figure and the 30% /
+60-75% splits are **estimates, not measurements.** Say "a report out this summer," never
+"studies show." Do not put the $2B number in a hook. **Re-verified 2026-12-13:** the $400-$600
+typical range, the $200-$2,000+ full range, the authors, the organization, the title and the
+2026-07-28 date are all unchanged in the coverage. The primary CPC document was still not
+reachable; the citation remains the trade coverage.
 https://www.realestatenews.com/2026/07/28/junk-brokerage-fees-cost-consumers-2b-annually-report-says
 **Angles open:** (1) the fee you have to explain and do not receive; (2) it hits both sides of
 the same deal at some firms; (3) your client learns about it at the closing table, which makes
@@ -688,6 +694,9 @@ carousel on the same entry count as **one** use, not two. Rows are written by
 | 2026-12-08 | F5 | The Brand Tax | 2 | scripts/broker-problems/BP-039-the-name-they-cant-say.md | video |
 | 2026-12-10 | E2 | Run The Math With Me | 2 | scripts/broker-problems/BP-040-five-things.md | video |
 | 2026-12-11 | A3 | The Slow Leak | 2 | scripts/broker-problems/BP-041-you-didnt-pick-it.md | video |
+| 2026-12-15 | F4 | The Brand Tax | 2 | scripts/broker-problems/BP-042-the-line-you-cant-shop.md | video |
+| 2026-12-17 | B3 | The Thing That Doesn't Make Sense | 2 | scripts/broker-problems/BP-043-same-page-every-firm.md | video |
+| 2026-12-18 | A1 | The Slow Leak | 2 | scripts/broker-problems/BP-044-the-fee-you-answer-for.md | video |
 
 ## Rejected
 
