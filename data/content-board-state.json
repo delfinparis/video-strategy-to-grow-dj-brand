@@ -1774,7 +1774,22 @@
    "has_body": true,
    "lane": "Agent Tip",
    "ref": "news-briefs/2026-12-12.md Redfin buyer-seller matching study, pub. 2026-12-11"
+  },
+  "https://app.notion.com/p/435313fa289281149af8f3dee284e79c": {
+   "has_body": true,
+   "lane": "Broker Problems",
+   "ref": "scripts/broker-problems/BP-043-same-page-every-firm.md"
+  },
+  "https://app.notion.com/p/435313fa28928188827ccba234c95b0d": {
+   "has_body": true,
+   "lane": "Broker Problems",
+   "ref": "scripts/broker-problems/BP-044-the-fee-you-answer-for.md"
+  },
+  "https://app.notion.com/p/435313fa289281d89c53e46ab1aada84": {
+   "has_body": true,
+   "lane": "Broker Problems",
+   "ref": "scripts/broker-problems/BP-042-the-line-you-cant-shop.md"
   }
  },
- "updated": "2026-12-12"
+ "updated": "2026-12-13"
 }
