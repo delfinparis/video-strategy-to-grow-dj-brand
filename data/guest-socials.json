@@ -1,13 +1,13 @@
 {
   "kelsey-caputo": {
-    "instagram": "https://www.instagram.com/kelseycaputofrinsrealtor",
+    "instagram": "https://www.instagram.com/kelseycaputofrinsrealtor/",
+    "instagram_alt": "https://www.instagram.com/kelseycaputorealtor/",
     "tiktok": "https://www.tiktok.com/@kelseycaputorealtor",
     "linkedin": "https://www.linkedin.com/in/kelsey-caputo-190141151/",
-    "facebook": "https://www.facebook.com/share/1Brb61ebV6/",
+    "facebook": "https://www.facebook.com/kelseycaputo.realtor/",
     "youtube": null,
-    "website": "https://kelseycaputorealtor.com/about",
-    "notes": "Episode description (keepingitrealpod.com, episode 2026-07-28) links to kelseycaputorealtor.com/about as her own site but carries no social links itself, only an email and phone number. The transcript names her handles at [00:41:32]-[00:42:14] but the auto-transcription is garbled ('Kelsey Caputo friends REALTOR' for Instagram, clearer 'Kelsey Caputo REALTOR' for TikTok), so it was not used as the sole source. Fetched her own website (kelseycaputorealtor.com/about) directly today, 2026-12-12, and read its social footer: Instagram https://www.instagram.com/kelseycaputofrinsrealtor (matches the garbled transcript mishearing -- 'frinsrealtor' is plausibly what the auto-transcript rendered as 'friends realtor'), TikTok https://www.tiktok.com/@kelseycaputorealtor (matches the transcript cleanly), LinkedIn https://www.linkedin.com/in/kelsey-caputo-190141151/, and a Facebook share-link https://www.facebook.com/share/1Brb61ebV6/ (an unusual mobile share-link format rather than a stable profile URL, but it is what her own site footer displays). Direct fetch confirmed HTTP 200 on the Instagram and TikTok links; LinkedIn returned HTTP 999, which is LinkedIn's standard bot-block response to automated fetches and not evidence the profile is wrong -- sourced from her own website, so used as-is. No YouTube link found on her site or in the episode description. Verified 2026-12-12.",
-    "episode_date": "2026-07-28"
+    "website": "https://kelseycaputorealtor.com/",
+    "notes": "Instagram @kelseycaputofrinsrealtor verified from transcript [00:41:32] (D.J. says 'Kelsey Caputo Frins REALTOR' -- 'Frins' is her married name suffix). Second account @kelseycaputorealtor also hers per web search but confirmed by transcript as TikTok handle only. TikTok @kelseycaputorealtor verified from transcript [00:41:43] and TikTok search results (multiple Florida Keys real estate videos confirmed). LinkedIn linkedin.com/in/kelsey-caputo-190141151/ verified via Google search. Facebook facebook.com/kelseycaputo.realtor/ verified via web search (NAR 30 Under 30 class of 2026 listing). YouTube: no personal channel found -- KIR episode YouTube link (youtu.be/e6aEaaWk0Xo) is the KIR channel, not hers. July 2026."
   },
   "allison-zimmerman": {
     "instagram": "https://www.instagram.com/cookeresidential/",
@@ -155,16 +155,6 @@
     "facebook": null,
     "youtube": null,
     "notes": "Solo D.J. Paris episode -- no external guest. D.J. Paris is the Keeping It Real host. No guest handles to tag or include in captions. 2026-07-28."
-  },
-  "kelsey-caputo": {
-    "instagram": "https://www.instagram.com/kelseycaputofrinsrealtor/",
-    "instagram_alt": "https://www.instagram.com/kelseycaputorealtor/",
-    "tiktok": "https://www.tiktok.com/@kelseycaputorealtor",
-    "linkedin": "https://www.linkedin.com/in/kelsey-caputo-190141151/",
-    "facebook": "https://www.facebook.com/kelseycaputo.realtor/",
-    "youtube": null,
-    "website": "https://kelseycaputorealtor.com/",
-    "notes": "Instagram @kelseycaputofrinsrealtor verified from transcript [00:41:32] (D.J. says 'Kelsey Caputo Frins REALTOR' -- 'Frins' is her married name suffix). Second account @kelseycaputorealtor also hers per web search but confirmed by transcript as TikTok handle only. TikTok @kelseycaputorealtor verified from transcript [00:41:43] and TikTok search results (multiple Florida Keys real estate videos confirmed). LinkedIn linkedin.com/in/kelsey-caputo-190141151/ verified via Google search. Facebook facebook.com/kelseycaputo.realtor/ verified via web search (NAR 30 Under 30 class of 2026 listing). YouTube: no personal channel found -- KIR episode YouTube link (youtu.be/e6aEaaWk0Xo) is the KIR channel, not hers. July 2026."
   },
   "kim-rittberg": {
     "instagram": "https://www.instagram.com/kimrittberg/",
@@ -317,5 +307,15 @@
     "website": null,
     "notes": "LinkedIn verified from the 2026-11-30 episode description HTML (episodes.json full_description), which links his name directly to https://www.linkedin.com/in/chris-linsell/ and says 'Please follow Chris on LinkedIn.' The episode image alt text 'Chris Linsell TheClose.com' confirms he is the same Chris Linsell known from The Close / Luxury Presence content work -- this resolves the previous conflict note. Guest is listed as Chief Marketing Officer at The Mitten Group, Traverse City, Michigan, two-time Inman Marketing All-Star. No Instagram, TikTok, Facebook, or YouTube handle found in the episode or via web search -- not guessed. LinkedIn only. Verified 2026-12-02.",
     "episode_date": "2026-11-30"
+  },
+  "caroline-bramhall": {
+    "instagram": "https://www.instagram.com/caroline_bramhall_realtor/",
+    "tiktok": null,
+    "linkedin": null,
+    "facebook": null,
+    "youtube": null,
+    "website": null,
+    "notes": "Instagram @caroline_bramhall_realtor verified from transcript: D.J. states the handle twice on air (00:04:44 and 01:09:21) as \"Caroline Bramhall underscore REALTOR\"; direct page load not confirmed -- VERIFY before tagging. No TikTok, LinkedIn, Facebook, or YouTube handle found via web search or transcript. The Bramhall Team is her team at Churchill Properties, Lynnfield (Linfield per episode), Massachusetts. December 2026.",
+    "episode_date": "2026-12-14"
   }
 }
