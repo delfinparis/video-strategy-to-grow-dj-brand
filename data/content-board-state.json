@@ -1789,7 +1789,17 @@
    "has_body": true,
    "lane": "Broker Problems",
    "ref": "scripts/broker-problems/BP-042-the-line-you-cant-shop.md"
+  },
+  "https://app.notion.com/p/439313fa2892813bb035e5046b4dd576": {
+   "has_body": true,
+   "lane": "Agent Tip",
+   "ref": "news-briefs/2026-12-17.md #1 NYC edited-listing-photo disclosure rule (NYC DCWP), proposed 2026-12-09"
+  },
+  "https://app.notion.com/p/439313fa289281d4bb1ef42a33e89c52": {
+   "has_body": true,
+   "lane": "Agent Tip",
+   "ref": "news-briefs/2026-12-17.md locked-in equity Q3 2026 (First American Data & Analytics), pub. 2026-12-16"
   }
  },
- "updated": "2026-12-16"
+ "updated": "2026-12-17"
 }
