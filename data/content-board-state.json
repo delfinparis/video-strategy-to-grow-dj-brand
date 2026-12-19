@@ -1799,7 +1799,57 @@
    "has_body": true,
    "lane": "Agent Tip",
    "ref": "news-briefs/2026-12-17.md locked-in equity Q3 2026 (First American Data & Analytics), pub. 2026-12-16"
+  },
+  "https://app.notion.com/p/43b313fa28928107b4fcdf98d681710f": {
+   "has_body": true,
+   "lane": "Broker Problems",
+   "ref": "scripts/broker-problems/BP-045-your-seller-never-picked-your-logo.md"
+  },
+  "https://app.notion.com/p/43b313fa2892810c8f49ee5526e6e8fe": {
+   "has_body": true,
+   "lane": "Broker Problems",
+   "ref": "scripts/broker-problems/BP-049-you-paid-for-those-brand-ads.md"
+  },
+  "https://app.notion.com/p/43b313fa28928173a385c903f1a16988": {
+   "has_body": true,
+   "lane": "Broker Problems",
+   "ref": "scripts/broker-problems/BP-046-nobody-walks-into-the-office.md"
+  },
+  "https://app.notion.com/p/43b313fa2892817d9db8d05366f2f9de": {
+   "has_body": true,
+   "lane": "Broker Problems",
+   "ref": "scripts/broker-problems/BP-053-the-sign-wasnt-the-difference.md"
+  },
+  "https://app.notion.com/p/43b313fa289281978baaebb7e46f5798": {
+   "has_body": true,
+   "lane": "Broker Problems",
+   "ref": "scripts/broker-problems/BP-054-agents-dont-believe-the-brand-pitch.md"
+  },
+  "https://app.notion.com/p/43b313fa289281a08642c9a01a8fd4e9": {
+   "has_body": true,
+   "lane": "Broker Problems",
+   "ref": "scripts/broker-problems/BP-051-your-clients-never-asked-for-a-famous-company.md"
+  },
+  "https://app.notion.com/p/43b313fa289281b28cbdfd2eb2ce60ae": {
+   "has_body": true,
+   "lane": "Broker Problems",
+   "ref": "scripts/broker-problems/BP-052-the-brand-gets-one-vote.md"
+  },
+  "https://app.notion.com/p/43b313fa289281b894e3fbbc75f479dc": {
+   "has_body": true,
+   "lane": "Broker Problems",
+   "ref": "scripts/broker-problems/BP-050-six-cents-leaves-first.md"
+  },
+  "https://app.notion.com/p/43b313fa289281c89468f84fc032256f": {
+   "has_body": true,
+   "lane": "Broker Problems",
+   "ref": "scripts/broker-problems/BP-047-most-sellers-never-talk-to-a-second-agent.md"
+  },
+  "https://app.notion.com/p/43b313fa289281dbba66dcc3c21a92f1": {
+   "has_body": true,
+   "lane": "Broker Problems",
+   "ref": "scripts/broker-problems/BP-048-your-logo-isnt-keeping-your-clients.md"
   }
  },
- "updated": "2026-12-18"
+ "updated": "2026-12-19"
 }
