@@ -1849,7 +1849,32 @@
    "has_body": true,
    "lane": "Broker Problems",
    "ref": "scripts/broker-problems/BP-048-your-logo-isnt-keeping-your-clients.md"
+  },
+  "https://app.notion.com/p/43c313fa2892811497b9d2e794a84711": {
+   "has_body": true,
+   "lane": "Broker Problems",
+   "ref": "scripts/broker-problems/BP-056-who-did-you-call.md"
+  },
+  "https://app.notion.com/p/43c313fa289281218e1adcc6baffb1fe": {
+   "has_body": true,
+   "lane": "Broker Problems",
+   "ref": "scripts/broker-problems/BP-057-eleven-of-them-were-hers.md"
+  },
+  "https://app.notion.com/p/43c313fa28928164a46cf9cd381a0aea": {
+   "has_body": true,
+   "lane": "Broker Problems",
+   "ref": "scripts/broker-problems/BP-055-who-the-brand-ads-are-for.md"
+  },
+  "https://app.notion.com/p/43c313fa2892816f9fe6f6c827ca4ccd": {
+   "has_body": true,
+   "lane": "Agent Tip",
+   "ref": "news-briefs/2026-12-20.md NAR 2026 Migration Trends (NAR, 2026-12-03)"
+  },
+  "https://app.notion.com/p/43c313fa2892819cb69eceeecaf5f939": {
+   "has_body": true,
+   "lane": "Agent Tip",
+   "ref": "news-briefs/2026-12-20.md Chicago city vs nine-county November 2026 (Illinois REALTORS via Chicago Agent Magazine, 2026-12-18)"
   }
  },
- "updated": "2026-12-19"
+ "updated": "2026-12-20"
 }
