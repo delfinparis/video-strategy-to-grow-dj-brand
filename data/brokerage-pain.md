@@ -697,6 +697,9 @@ carousel on the same entry count as **one** use, not two. Rows are written by
 | 2026-12-15 | F4 | The Brand Tax | 2 | scripts/broker-problems/BP-042-the-line-you-cant-shop.md | video |
 | 2026-12-17 | B3 | The Thing That Doesn't Make Sense | 2 | scripts/broker-problems/BP-043-same-page-every-firm.md | video |
 | 2026-12-18 | A1 | The Slow Leak | 2 | scripts/broker-problems/BP-044-the-fee-you-answer-for.md | video |
+| 2026-12-22 | F6 | The Brand Tax | 2 | scripts/broker-problems/BP-055-who-the-brand-ads-are-for.md | video |
+| 2026-12-24 | C2 | The Silence | 2 | scripts/broker-problems/BP-056-who-did-you-call.md | video |
+| 2026-12-25 | B1 | The Thing That Doesn't Make Sense | 2 | scripts/broker-problems/BP-057-eleven-of-them-were-hers.md | video |
 
 ## Rejected
 
