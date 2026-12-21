@@ -188,7 +188,9 @@ Music Prompt, Data Source, social captions, Council Review) is unchanged.
 
 ## Always include an AI Music Prompt with every walk-and-talk script
 
-**Scope:** Any 30-35s talking-head script in this repo. Specifically:
+**Scope:** Every walk-and-talk talking-head script in this repo (30s max; Stupid Things about 40s). Specifically:
+- All `scripts/stupid-things/` scripts
+- All `scripts/broker-problems/` scripts
 - All `scripts/inside-the-industry/` scripts (NF, IS, IA)
 - All `scripts/the-playbook/` scripts
 - All `scripts/takes/` scripts
