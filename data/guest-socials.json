@@ -1,4 +1,14 @@
 {
+  "brielle-brown": {
+    "instagram": null,
+    "tiktok": null,
+    "linkedin": null,
+    "facebook": null,
+    "youtube": null,
+    "website": "https://briellebrownrealestate.com",
+    "notes": "Brokerage is Agresti Real Estate (Erie & Crawford County, PA, and now Lee County, FL), confirmed from her own site, briellebrownrealestate.com, fetched 2026-12-23 -- the 2026-12-22 episode's auto-transcript mis-hears this as 'a grusty real estate' [00:03:33], the same failure mode already logged for 'Cook' vs 'Cooke Residential' above. Instagram: the episode intro says to follow her, then the auto-transcript gives a garbled, self-contradicting spelling ('it's Brielle B,' then 'Brielle with two Ls,' [00:04:21]-[00:04:32], repeated near-identically in the outro). No link in the episode description or analysis JSON, no social links found on her own site (checked two page segments), and web search for 'Brielle Brown Agresti Real Estate Instagram' surfaced only her Redfin agent profile, no social links. Also searched the literal candidate reading 'itsbrielleb' with no match to her. No handle for Facebook, LinkedIn, or TikTok mentioned on air or found anywhere searched. VERIFY before posting on every platform -- none found, none guessed. Verified 2026-12-23.",
+    "episode_date": "2026-12-22"
+  },
   "kelsey-caputo": {
     "instagram": "https://www.instagram.com/kelseycaputofrinsrealtor/",
     "instagram_alt": "https://www.instagram.com/kelseycaputorealtor/",
