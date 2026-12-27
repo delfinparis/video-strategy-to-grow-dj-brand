@@ -1884,7 +1884,22 @@
    "has_body": true,
    "lane": "Agent Tip",
    "ref": "news-briefs/2026-12-25.md new home sales November (Census/NAHB, 2026-12-23)"
+  },
+  "https://app.notion.com/p/443313fa2892815fb5d5e2b58abd9d2a": {
+   "has_body": true,
+   "lane": "Broker Problems",
+   "ref": "scripts/broker-problems/BP-058-never-fought-for-yours.md"
+  },
+  "https://app.notion.com/p/443313fa28928175b56ef54215814252": {
+   "has_body": true,
+   "lane": "Broker Problems",
+   "ref": "scripts/broker-problems/BP-059-somebody-noticed.md"
+  },
+  "https://app.notion.com/p/443313fa289281e488dadc3ed45735f7": {
+   "has_body": true,
+   "lane": "Broker Problems",
+   "ref": "scripts/broker-problems/BP-060-the-address-they-own.md"
   }
  },
- "updated": "2026-12-26"
+ "updated": "2026-12-27"
 }
