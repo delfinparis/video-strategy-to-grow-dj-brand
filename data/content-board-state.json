@@ -1899,7 +1899,17 @@
    "has_body": true,
    "lane": "Broker Problems",
    "ref": "scripts/broker-problems/BP-060-the-address-they-own.md"
+  },
+  "https://app.notion.com/p/444313fa28928104b3f1e0db17edf38c": {
+   "has_body": true,
+   "lane": "Agent Tip",
+   "ref": "news-briefs/2026-12-28.md Fannie Mae condo reserve requirement (LL-2026-03, 2026-03-18)"
+  },
+  "https://app.notion.com/p/444313fa28928125b182d33cc1938260": {
+   "has_body": true,
+   "lane": "Agent Tip",
+   "ref": "news-briefs/2026-12-28.md Realtor.com Down Payment Savings report (2026-12-28)"
   }
  },
- "updated": "2026-12-27"
+ "updated": "2026-12-28"
 }
