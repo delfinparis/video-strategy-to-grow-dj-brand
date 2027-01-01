@@ -346,5 +346,15 @@
     "website": "https://nestedgerealty.com",
     "notes": "NEST Edge Realty (Chappaqua, Westchester County NY). Episode outro says the firm's Instagram handle is 'Nest Edge Realty' (transcript ~68:19) but the exact handle was not verified by web search (nestedgerealty.com site shows a generic Instagram link, no handle surfaced). No personal handles found. None guessed. Verified 2026-12-30.",
     "episode_date": "2026-12-29"
+  },
+  "mike-klijanowicz": {
+    "instagram": null,
+    "tiktok": null,
+    "linkedin": null,
+    "facebook": null,
+    "youtube": "https://www.youtube.com/@isellmdhomes",
+    "website": "https://ghimirehomes.com/agent/michael-d-klijanowicz",
+    "notes": "Episode description (episodes.json, 2026-12-31 item9818) links only to ghimirehomes.com and an info@ email, no social handles. Transcript: D.J. says at the close that the link and his Facebook page are in the show notes, but no handle is spoken on air. Reached his own agent bio page from the brokerage site linked in the episode description (ghimirehomes.com/agent/michael-d-klijanowicz): it gives his personal YouTube as www.YouTube.com/isellmdhomes (verified, his own page, his own words: to watch his videos visit his main channel). The Facebook/Instagram/LinkedIn/YouTube links on ghimirehomes.com belong to the brokerage or to owner Kris Ghimire, not to Mike personally -- confirmed by reading the page, not guessed. Web search (Google via agent) surfaced ratemyagent.com, homelight.com, activerain.com (blog handle biggmike78, page title references WWW.ISELLMDHOMES.COM, matching the verified YouTube domain) and older Cummings & Co. Realtors listings consistent with his stated Baltimore-area practice, but none of those pages themselves show a personal Instagram, Facebook, LinkedIn, or TikTok handle for him -- so none is tagged. VERIFY before posting on Instagram, Facebook, LinkedIn, and TikTok: none found, none guessed. Verified 2027-01-01.",
+    "episode_date": "2026-12-31"
   }
 }
